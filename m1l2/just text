@@ -1,0 +1,33 @@
+import 'package:flutter/material.dart';
+
+void main() {
+    runApp(const MyApp());
+}
+
+class MyApp extends StatelessWidget {
+    const MyApp({Key? key}) : super(key: key);
+
+    @override
+    Widget build(BuildContext context) {
+        return MaterialApp(
+            home: Scaffold(
+                appBar: AppBar(title: const Text('Simple Function')),
+                body: Center(
+                    child: Text(
+                        'Result: ${somar(5, 3)}',
+                        style: const TextStyle(fontSize: 24),
+                    ),
+                ),
+            ),
+        );
+    }
+}
+
+
+int somar(int a, int b) {
+    return a + b;
+}
+
+
+
+
